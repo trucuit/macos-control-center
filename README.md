@@ -1,55 +1,61 @@
-# macos-control-center
+# macOS Control Center
 
-Updated on 2026-03-01.
+Tool quản lý tiến trình macOS — quan sát và kiểm soát app, process, service đang chạy. Hỗ trợ cả CLI và UI.
 
-## Overview
+## 📋 Tính năng
 
-Tool viết bằng Swift để quan sát và kiểm soát app/process/service đang chạy trên macOS, gồm cả CLI và UI.
+- Liệt kê tất cả process đang chạy
+- Tìm kiếm process theo tên/PID
+- Kill/restart process
+- Giám sát CPU & Memory usage
+- Giao diện CLI + native macOS UI
 
-## Tech Stack
+## 🛠️ Công nghệ
 
-- Swift Package
+- **Language:** Swift
+- **Framework:** AppKit
+- **Build:** Swift Package Manager
 
-Detected source languages:
-- Swift: 6 files
-- Markdown: 5 files
-- Shell: 1 files
+## ⚙️ Cài đặt
 
-## Project Structure
+### Yêu cầu
 
-```text
-macos-control-center/
-- .gitignore
-- Assets/
-- dist/
-- Package.swift
-- README.md
-- scripts/
-- Sources/
-```
+- macOS 13.0+
+- Xcode 14+ hoặc Swift CLI
 
-## Setup and Run
+### 1. Clone & build
 
 ```bash
-cd /Users/user/Public/Workspace/Projects/macos-control-center
+git clone https://github.com/trucuit/macos-control-center.git
+cd macos-control-center
 swift build
+```
+
+### 2. Chạy ứng dụng
+
+```bash
 swift run
 ```
 
-## Repository
+## 📁 Cấu trúc
 
-- Git branch: main
-- Working tree clean: Yes
-- Remotes:
-- github	https://github.com/trucuit/macos-control-center.git (fetch)
-- github	https://github.com/trucuit/macos-control-center.git (push)
+```
+macos-control-center/
+├── Sources/       # Swift source code
+├── Assets/        # App icons & resources
+├── scripts/       # Build & install scripts
+├── dist/          # Distribution builds
+└── Package.swift  # SPM manifest
+```
 
-## Notes
+## 🔒 Bảo mật
 
-- This README was generated from current source structure and build metadata.
-- Update commands and architecture details if project behavior changes.
+Ứng dụng yêu cầu quyền quản lý process. Không cần API key hay credentials.
 
-## Author
+## 📄 License
 
-- trung truc
-- GitHub: https://github.com/trucuit
+All rights reserved.
+
+## 👤 Author
+
+**trung truc** — [GitHub](https://github.com/trucuit)
